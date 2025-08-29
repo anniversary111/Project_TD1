@@ -1,0 +1,362 @@
+{
+  "P01": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 5.1068549156188965
+      },
+      {
+        "rank": 16,
+        "val_mae": 5.1065897941589355
+      },
+      {
+        "rank": 32,
+        "val_mae": 5.109051704406738
+      }
+    ],
+    "chosen_rank": 16,
+    "is_long_tail": true
+  },
+  "P02": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 3.203789710998535
+      },
+      {
+        "rank": 16,
+        "val_mae": 3.1759212017059326
+      },
+      {
+        "rank": 32,
+        "val_mae": 3.2629666328430176
+      }
+    ],
+    "chosen_rank": 16,
+    "is_long_tail": true
+  },
+  "P03": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 3.2588353157043457
+      },
+      {
+        "rank": 16,
+        "val_mae": 2.844592809677124
+      },
+      {
+        "rank": 32,
+        "val_mae": 2.399721622467041
+      }
+    ],
+    "chosen_rank": 32,
+    "is_long_tail": true
+  },
+  "P04": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 2.8734798431396484
+      },
+      {
+        "rank": 16,
+        "val_mae": 2.6879138946533203
+      },
+      {
+        "rank": 32,
+        "val_mae": 2.2191860675811768
+      }
+    ],
+    "chosen_rank": 32,
+    "is_long_tail": true
+  },
+  "P05": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 5.210616588592529
+      },
+      {
+        "rank": 16,
+        "val_mae": 5.215736389160156
+      },
+      {
+        "rank": 32,
+        "val_mae": 5.216286659240723
+      }
+    ],
+    "chosen_rank": 8,
+    "is_long_tail": true
+  },
+  "P06": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 5.800052642822266
+      },
+      {
+        "rank": 16,
+        "val_mae": 5.800156593322754
+      },
+      {
+        "rank": 32,
+        "val_mae": 5.801955223083496
+      }
+    ],
+    "chosen_rank": 8,
+    "is_long_tail": true
+  },
+  "P07": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 3.691580057144165
+      },
+      {
+        "rank": 16,
+        "val_mae": 3.1793055534362793
+      },
+      {
+        "rank": 32,
+        "val_mae": 2.77909517288208
+      }
+    ],
+    "chosen_rank": 32,
+    "is_long_tail": true
+  },
+  "P10": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 1.6175479888916016
+      },
+      {
+        "rank": 16,
+        "val_mae": 1.3527061939239502
+      },
+      {
+        "rank": 32,
+        "val_mae": 1.253889799118042
+      }
+    ],
+    "chosen_rank": 32,
+    "is_long_tail": true
+  },
+  "P11": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 7.931661605834961
+      },
+      {
+        "rank": 16,
+        "val_mae": 7.931455135345459
+      },
+      {
+        "rank": 32,
+        "val_mae": 7.932455539703369
+      }
+    ],
+    "chosen_rank": 32,
+    "is_long_tail": true
+  },
+  "P12": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 3.360372304916382
+      },
+      {
+        "rank": 16,
+        "val_mae": 3.0108063220977783
+      },
+      {
+        "rank": 32,
+        "val_mae": 2.7292003631591797
+      }
+    ],
+    "chosen_rank": 32,
+    "is_long_tail": true
+  },
+  "P13": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 6.2787628173828125
+      },
+      {
+        "rank": 16,
+        "val_mae": 6.279373645782471
+      },
+      {
+        "rank": 32,
+        "val_mae": 6.279684066772461
+      }
+    ],
+    "chosen_rank": 32,
+    "is_long_tail": true
+  },
+  "P15": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 6.566667079925537
+      },
+      {
+        "rank": 16,
+        "val_mae": 6.566667079925537
+      },
+      {
+        "rank": 32,
+        "val_mae": 6.566667079925537
+      }
+    ],
+    "chosen_rank": 32,
+    "is_long_tail": true
+  },
+  "P16": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 2.721113681793213
+      },
+      {
+        "rank": 16,
+        "val_mae": 2.565084934234619
+      },
+      {
+        "rank": 32,
+        "val_mae": 2.672513246536255
+      }
+    ],
+    "chosen_rank": 16,
+    "is_long_tail": true
+  },
+  "P17": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 3.622574806213379
+      },
+      {
+        "rank": 16,
+        "val_mae": 3.143606185913086
+      },
+      {
+        "rank": 32,
+        "val_mae": 2.757502317428589
+      }
+    ],
+    "chosen_rank": 32,
+    "is_long_tail": true
+  },
+  "P18": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 4.974304676055908
+      },
+      {
+        "rank": 16,
+        "val_mae": 4.92344856262207
+      },
+      {
+        "rank": 32,
+        "val_mae": 4.946877479553223
+      }
+    ],
+    "chosen_rank": 16,
+    "is_long_tail": true
+  },
+  "P19": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 2.955585479736328
+      },
+      {
+        "rank": 16,
+        "val_mae": 2.555008888244629
+      },
+      {
+        "rank": 32,
+        "val_mae": 2.315932512283325
+      }
+    ],
+    "chosen_rank": 32,
+    "is_long_tail": true
+  },
+  "P21": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 6.951504707336426
+      },
+      {
+        "rank": 16,
+        "val_mae": 7.089587211608887
+      },
+      {
+        "rank": 32,
+        "val_mae": 7.110357284545898
+      }
+    ],
+    "chosen_rank": 8,
+    "is_long_tail": true
+  },
+  "P22": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 5.667411804199219
+      },
+      {
+        "rank": 16,
+        "val_mae": 5.893975257873535
+      },
+      {
+        "rank": 32,
+        "val_mae": 5.667548656463623
+      }
+    ],
+    "chosen_rank": 8,
+    "is_long_tail": true
+  },
+  "P23": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 4.449038028717041
+      },
+      {
+        "rank": 16,
+        "val_mae": 4.488072395324707
+      },
+      {
+        "rank": 32,
+        "val_mae": 4.496316909790039
+      }
+    ],
+    "chosen_rank": 8,
+    "is_long_tail": true
+  },
+  "P24": {
+    "screen": [
+      {
+        "rank": 8,
+        "val_mae": 2.083214044570923
+      },
+      {
+        "rank": 16,
+        "val_mae": 1.7836486101150513
+      },
+      {
+        "rank": 32,
+        "val_mae": 1.6478981971740723
+      }
+    ],
+    "chosen_rank": 32,
+    "is_long_tail": true
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "channels": [
+    "bg_filled",
+    "insulin_filled",
+    "carbs_filled",
+    "hr_filled",
+    "steps_filled",
+    "cals_filled",
+    "bg_missing",
+    "insulin_missing",
+    "carbs_missing",
+    "hr_missing",
+    "steps_missing",
+    "cals_missing",
+    "bg_deltat",
+    "insulin_deltat",
+    "carbs_deltat",
+    "hr_deltat",
+    "steps_deltat",
+    "cals_deltat",
+    "meal_proxy",
+    "bolus_proxy",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos"
+  ],
+  "notes": {
+    "zscore_channels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "missing_channels": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "deltat_channels": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "target": "bg[t+6] (+30min)",
+    "window_T": 24
+  }
+}

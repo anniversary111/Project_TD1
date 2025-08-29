@@ -1,0 +1,2 @@
+total_patients,total_records,avg_duration_days,patients_with_duplicates,avg_non_5min_ratio,patients_high_gap_ratio,avg_bg_missing_rate,avg_insulin_missing_rate,patients_all_missing_insulin,interpolation_threshold_min,segment_threshold_min,min_window_length_min,acf_patients_analyzed,recommended_window_length_hours
+20,2875613,194.1,20,0.4642734283518856,0,0.7110854357001584,0.676563693169508,1,15,15,150,0,2.0

@@ -1,0 +1,2 @@
+lookback_hours,lookback_steps,prediction_horizon_minutes,prediction_steps,stride_minutes,min_valid_ratio,interpolation_max_gap_minutes,segment_min_length_minutes
+2.0,24,30,6,5,0.8,15,150

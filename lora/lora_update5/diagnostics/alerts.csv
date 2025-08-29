@@ -1,0 +1,3 @@
+type,message
+ybin_range,BG分箱MAE极差为0.837 (>0.25)
+calibration,"校准异常：斜率=0.831, 截距=1.400 (期望~1/0)"
